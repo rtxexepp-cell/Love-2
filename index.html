@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>love</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Boogaloo&family=Mali:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Sniglet:wght@400;800&family=Yuyu&display=swap"
+        rel="stylesheet">
+    <style>
+        .y:hover {
+            animation: x 3s infinite;
+
+        }
+
+        @keyframes x {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(2);
+            }
+
+            100% {
+                transform: scale(0);
+            }
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2I32QGO0CVfu-7k0icO6taF_UkThxQJ3CnFL8M8RubEA2KfOBMdKNdsBV&s=10);
+            background-position: center;
+            height: 100vh;
+            background-size: cover;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+
+            font-family: "Boogaloo", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+
+            height: 10vh;
+
+
+        }
+
+        .r {
+
+            width: 300px;
+            height: 300px;
+
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+
+            border-radius: 15px;
+            display: flex;
+      align-items: center;
+      flex-direction: column;
+    gap: 10px;
+           
+        }
+        .g:hover {
+transform: scale(1.1);
+border: 1px rgb(0, 0, 0) solid;
+border-radius: 3px;
+background: none;
+        }
+        .e:hover {
+            animation: vv 3s;
+        }
+        @keyframes vv {
+            0% {
+                transform: rotate(1deg);
+            }
+            50% {
+                transform: rotate(360deg);
+            }
+        }
+        .g {
+          
+  font-family: "Boogaloo", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+
+        }
+        .nn {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.yy, .tt {
+    background: pink;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.done {
+    background: #2ed573 !important; /* สีเขียวเมื่อเลือกรูปแล้ว */
+}
+
+.yy:hover {
+    background: hotpink;
+}
+
+.tt:hover {
+    background: lightpink;
+}
+
+input[type="file"] {
+    display: none;
+}
+        
+    </style>
+</head>
+
+<body>
+    <h1 class="y">Test love</h1>
+    <div class="r">
+         <h1 class="e">love %</h1>
+        <label for="img1" class="yy" id="btn1">💕 เลือกรูปที่ 1</label>
+<input type="file" id="img1" accept="image/*">
+
+<label for="img2" class="tt" id="btn2">💖 เลือกรูปที่ 2</label>
+<input type="file" id="img2" accept="image/*">
+  
+       <button class="g" id="bth">play</button>
+    </div>
+</body>
+<script src="c.js"></script>
+</html>
